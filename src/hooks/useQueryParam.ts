@@ -14,7 +14,7 @@ export default function useQueryParam(paramName: string): {paramValue: string, s
     url.searchParams.set(paramName, value);
 
     window.history.replaceState(history.state, '', url.href);
-  }, []);
+  }, [paramName]);
 
   return {
     paramValue: value,

@@ -11,7 +11,7 @@ import styles from "./SearchUsers.module.css";
 
 export default function SearchUsers() {
   const {paramValue, setParamValue} = useQueryParam("search");
-  const setParamValueDebounced = useMemo(() => debounce(setParamValue, 300), []);
+  const setParamValueDebounced = useMemo(() => debounce(setParamValue, 300), [setParamValue]);
 
   const {users, isLoading} = useSearchUsers(paramValue);
 

@@ -7,7 +7,7 @@ export default function useSearchUsers(query: string): {isLoading: boolean, user
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [users, setUsers] = useState<Array<User>>([]);
 
-  const lastReqPromiseRef = useRef<Function>(null);
+  const lastReqPromiseRef = useRef<Promise<ReturnType<getUsers>> | null>(null);
 
   useEffect(() => {
     setIsLoading(true);
