@@ -1,0 +1,15 @@
+.searchUsers {
+    background: lightgray;
+    width: 480px;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    display: flex;
+    flex-direction: column;
+}
+
+.inputContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 0 16px;
+}
